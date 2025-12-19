@@ -1,0 +1,2 @@
+Final year Computer Science student with experience in Python, basic machine learning,
+data structures, Git, and problem solving. Familiar with Streamlit and Flask.
